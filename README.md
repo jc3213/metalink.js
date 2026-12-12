@@ -15,14 +15,25 @@
 
 ## Syntax
 ```javascript
-let file1 = {url: {url: 'https://jc3213.github.io/metalink.js/metalink.js', location: 'en'}, version: '0.1.0'};
-let file2 = {url: 'https://github.com/jc3213/metalink.js/archive/refs/heads/main.zip', name: 'metalink.js_by_@jc3213.zip'}
+let file1 = {
+    url: {
+        url: 'https://jc3213.github.io/metalink.js/metalink.js',
+        location: 'en'
+    },
+    version: '0.1.0'
+};
+
+let file2 = {
+    url: 'https://github.com/jc3213/metalink.js/archive/refs/heads/main.zip',
+    name: 'metalink.js_by_@jc3213.zip'
+};
+
 let metalink = new Metalink(file1, file2);
 ```
 
 ## Properties
 - [url](#url) **required**
-- [name](#name) **required**
+- [name](#name)
 - [size](#size)
 - [version](#version)
 - [language](#language)
@@ -35,13 +46,15 @@ let metalink = new Metalink(file1, file2);
 - `string`
 - `object`: { *url*, *location* }
   - `url`: `string`
+      - **required**
   - `location`: `string`
+      - *optional*
 - `array`: [ *string1*, *string2*, *string3*, ... ]
 - `array`: [ *object1*, *object2*, *object3*, ... ]
 
 ### name
 - The name of the file
--  **required**
+- *optional*
 - `string`
 
 ### size
